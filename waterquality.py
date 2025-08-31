@@ -4,7 +4,7 @@ from sklearn.model_selection import train_test_split
 from sklearn.tree import DecisionTreeClassifier
 from sklearn.metrics import accuracy_score, classification_report
 # Load dataset
-df = pd.read_csv("D:/water quality/water_potability.csv")
+df = pd.read_csv("water_potability.csv")
 
 # Preview data
 print(df.head())
@@ -20,5 +20,6 @@ X_train, X_test, y_train, y_test = train_test_split(X, y, test_size=0.2, random_
 # Decision Tree Classifier
 model = DecisionTreeClassifier()
 model.fit(X_train, y_train)
+
 
 
